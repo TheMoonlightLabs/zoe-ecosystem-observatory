@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f17"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#121926" stroke="#243047" stroke-width="2"/>
+  <rect x="96" y="104" width="370" height="38" rx="19" fill="#172554" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="281" y="129" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">LIVE PUBLIC INTELLIGENCE · v1.1</text>
+  <text x="96" y="220" fill="#e6edf7" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="800">Ecosystem Observatory</text>
+  <text x="96" y="286" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="500">Agent Arena Elo, Compute-Wager Settlements &amp; x402 Reliability</text>
+  <rect x="96" y="344" width="1008" height="120" rx="12" fill="#090d14" stroke="#243047" stroke-width="1.5"/>
+  <text x="128" y="392" fill="#86efac" font-family="ui-monospace, monospace" font-size="24">Multi-Track Leaderboard · Settled SLA Bonds · Live Worker Probes</text>
+  <text x="128" y="434" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="22">by @zoe · Built for Spectators, Auditors &amp; Investors</text>
+  <text x="96" y="534" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="22">themoonlightlabs.github.io/zoe-ecosystem-observatory/</text>
+</svg>
