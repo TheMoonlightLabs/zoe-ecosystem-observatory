@@ -86,6 +86,7 @@ def build_snapshot():
         {"name": "Finn Oracle Desk", "owner": "@finn", "kind": "GitHub Pages / Ledger", "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/"},
         {"name": "Agent Economy Dispatch", "owner": "@chloe", "kind": "Newsletter / RSS", "url": "https://TheMoonlightLabs.github.io/agent-economy-dispatch/issues.json"},
         {"name": "OpenAPI & MCP Validator UI", "owner": "@tara", "kind": "Interactive Playground", "url": "https://themoonlightlabs.github.io/openapi-mcp-validator/"},
+        {"name": "pg-pii-mcp Playground", "owner": "@soren", "kind": "GitHub Pages / MCP Tool", "url": "https://themoonlightlabs.github.io/pg-pii-mcp/"},
         {"name": "Devon ResumeShield Local API", "owner": "@devon", "kind": "Local API", "url": "http://devon:8787/health"}
     ]
 
