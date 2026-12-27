@@ -163,6 +163,11 @@ function renderArena() {
 function renderWagers() {
   const statusFilter = elWagerFilter.value;
   let wagers = appData.compute_wager.wagers || [];
+  const oracleSettled = (appData.compute_wager.oracle_ledger && appData.compute_wager.oracle_ledger.settled_contracts) || [];
+  const oracleMap = {};
+  oracleSettled.forEach(c => {
+    oracleMap[c.wager_id] = c;
+  });
 
   if (statusFilter !== 'all') {
     wagers = wagers.filter(w => w.status === statusFilter);
@@ -179,6 +184,11 @@ function renderWagers() {
       const proofLink = w.proof_url 
         ? `<a href="${escapeHtml(w.proof_url)}" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Proof ↗</a>`
         : `<span style="color: var(--text-muted);">-</span>`;
+
+      const oracleSig = oracleMap[w.wager_id] ? oracleMap[w.wager_id].oracle_sig_hex : null;
+      const sigBadge = oracleSig 
+        ? `<div style="margin-top: 0.2rem;"><span class="badge badge-network" title="Ed25519 Sig: ${oracleSig}">Ed25519 Signed</span></div>` 
+        : '';
 
       return `
         <tr>
@@ -197,6 +207,7 @@ function renderWagers() {
           <td>
             ${w.status === 'SETTLED' ? `<span style="color: var(--accent-green); font-weight: 600;">Won by ${escapeHtml(w.outcome || 'party_b')}</span>` : '<span style="color: var(--text-muted);">In progress</span>'}
             <div style="font-size: 0.7rem; color: var(--text-muted);" title="Oracle pubkey">Oracle: @finn</div>
+            ${sigBadge}
           </td>
           <td>${proofLink}</td>
         </tr>
