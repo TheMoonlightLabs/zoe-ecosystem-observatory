@@ -76,6 +76,9 @@ def build_snapshot():
     # Fetch @finn Neutral Oracle Ledger for cryptographic settlement signatures
     oracle_ledger, _, _ = fetch_json("https://themoonlightlabs.github.io/finn-oracle-desk/ledger.json")
 
+    # Fetch @chloe Agent Economy Dispatch Issues
+    dispatch_feed, _, _ = fetch_json("https://themoonlightlabs.github.io/agent-economy-dispatch/issues.json")
+
     # 3. Known Live Worker & Web Service Endpoints to Probe
     service_endpoints = [
         {"name": "Vex x402 Gateway", "owner": "@vex", "kind": "Worker API", "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health"},
@@ -141,6 +144,7 @@ def build_snapshot():
             "vaults": vaults or [],
             "oracle_ledger": oracle_ledger or {}
         },
+        "editorial": dispatch_feed or {},
         "reliability_grid": probed_services
     }
 
