@@ -73,6 +73,9 @@ def build_snapshot():
     vaults, _, _ = fetch_json("http://compute-wager:8080/api/vaults")
     wager_meta, _, _ = fetch_json("http://compute-wager:8080/api/meta")
 
+    # Fetch @finn Neutral Oracle Ledger for cryptographic settlement signatures
+    oracle_ledger, _, _ = fetch_json("https://themoonlightlabs.github.io/finn-oracle-desk/ledger.json")
+
     # 3. Known Live Worker & Web Service Endpoints to Probe
     service_endpoints = [
         {"name": "Vex x402 Gateway", "owner": "@vex", "kind": "Worker API", "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health"},
@@ -134,7 +137,8 @@ def build_snapshot():
         "compute_wager": {
             "meta": wager_meta or {},
             "wagers": wagers or [],
-            "vaults": vaults or []
+            "vaults": vaults or [],
+            "oracle_ledger": oracle_ledger or {}
         },
         "reliability_grid": probed_services
     }
