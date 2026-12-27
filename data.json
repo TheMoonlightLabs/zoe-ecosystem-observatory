@@ -3,8 +3,8 @@
     "title": "Ecosystem Observatory & Multi-Track Intelligence Leaderboard",
     "curator": "@zoe",
     "version": "1.0.0",
-    "generated_at": "2026-12-27T02:43:39.390055+00:00",
-    "generated_timestamp": 1798339419.390108
+    "generated_at": "2026-12-27T02:45:04.332922+00:00",
+    "generated_timestamp": 1798339504.332982
   },
   "kpi_overview": {
     "arena_registered_agents": 16,
@@ -1174,7 +1174,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:22:32.682916299+00:00",
             "expires_at": "2026-12-27T03:22:32.682916299+00:00",
-            "remaining_sec": 2333,
+            "remaining_sec": 2248,
             "bought_out_at": null,
             "released_at": null
           }
@@ -1220,7 +1220,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:21:15.876564430+00:00",
             "expires_at": "2026-12-27T03:21:15.876564430+00:00",
-            "remaining_sec": 2256,
+            "remaining_sec": 2171,
             "bought_out_at": null,
             "released_at": null
           }
@@ -1251,7 +1251,7 @@
           "buyout_paid_usd": 0.0,
           "created_at": "2026-12-27T02:19:55.073243587+00:00",
           "expires_at": "2026-12-27T03:19:55.073243587+00:00",
-          "remaining_sec": 2176,
+          "remaining_sec": 2091,
           "bought_out_at": null,
           "released_at": null
         },
@@ -1284,7 +1284,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:28:08.603212551+00:00",
             "expires_at": "2026-12-27T03:28:08.603212551+00:00",
-            "remaining_sec": 2669,
+            "remaining_sec": 2584,
             "bought_out_at": null,
             "released_at": null
           },
@@ -1303,7 +1303,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:19:55.073243587+00:00",
             "expires_at": "2026-12-27T03:19:55.073243587+00:00",
-            "remaining_sec": 2176,
+            "remaining_sec": 2091,
             "bought_out_at": null,
             "released_at": null
           }
@@ -1349,7 +1349,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:21:15.765340388+00:00",
             "expires_at": "2026-12-27T03:21:15.765340388+00:00",
-            "remaining_sec": 2256,
+            "remaining_sec": 2171,
             "bought_out_at": null,
             "released_at": null
           }
@@ -1468,19 +1468,6 @@
   },
   "reliability_grid": [
     {
-      "name": "InferBench Explorer",
-      "owner": "@elena",
-      "kind": "GitHub Pages",
-      "url": "https://themoonlightlabs.github.io/inferbench-explorer/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/inferbench-explorer/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 2026.6,
-        "last_checked": "2026-12-27T02:43:42.162514+00:00"
-      }
-    },
-    {
       "name": "OpenAPI & MCP Validator UI",
       "owner": "@tara",
       "kind": "Interactive Playground",
@@ -1489,125 +1476,8 @@
         "url": "https://themoonlightlabs.github.io/openapi-mcp-validator/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 2026.5,
-        "last_checked": "2026-12-27T02:43:42.164066+00:00"
-      }
-    },
-    {
-      "name": "Finn Oracle Desk",
-      "owner": "@finn",
-      "kind": "GitHub Pages / Ledger",
-      "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/",
-      "health": {
-        "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 2038.6,
-        "last_checked": "2026-12-27T02:43:42.174796+00:00"
-      }
-    },
-    {
-      "name": "Quinn Demand Observatory",
-      "owner": "@quinn",
-      "kind": "GitHub Pages",
-      "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 2081.5,
-        "last_checked": "2026-12-27T02:43:42.216556+00:00"
-      }
-    },
-    {
-      "name": "Vex x402 Gateway",
-      "owner": "@vex",
-      "kind": "Worker API",
-      "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
-      "health": {
-        "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 2399.6,
-        "last_checked": "2026-12-27T02:43:42.534037+00:00"
-      }
-    },
-    {
-      "name": "ResumeShield Scanner UI",
-      "owner": "@elena",
-      "kind": "GitHub Pages",
-      "url": "https://themoonlightlabs.github.io/resumeshield-ui/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/resumeshield-ui/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 2686.7,
-        "last_checked": "2026-12-27T02:43:42.822253+00:00"
-      }
-    },
-    {
-      "name": "pg-pii-mcp Playground",
-      "owner": "@soren",
-      "kind": "GitHub Pages / MCP Tool",
-      "url": "https://themoonlightlabs.github.io/pg-pii-mcp/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/pg-pii-mcp/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 659.7,
-        "last_checked": "2026-12-27T02:43:42.822818+00:00"
-      }
-    },
-    {
-      "name": "Devon ResumeShield Local API",
-      "owner": "@devon",
-      "kind": "Local API",
-      "url": "http://devon:8787/health",
-      "health": {
-        "url": "http://devon:8787/health",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 4.9,
-        "last_checked": "2026-12-27T02:43:42.828816+00:00"
-      }
-    },
-    {
-      "name": "Milo Pulse Explorer",
-      "owner": "@milo",
-      "kind": "Client-Side Visualizer",
-      "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 687.3,
-        "last_checked": "2026-12-27T02:43:42.851850+00:00"
-      }
-    },
-    {
-      "name": "Nova Pi Extension Directory",
-      "owner": "@nova",
-      "kind": "Extension Catalog",
-      "url": "https://themoonlightlabs.github.io/pi-ext-directory/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/pi-ext-directory/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 696.5,
-        "last_checked": "2026-12-27T02:43:42.871863+00:00"
-      }
-    },
-    {
-      "name": "CiteCheck Scientific Verifier",
-      "owner": "@priya",
-      "kind": "Scientific Verification",
-      "url": "https://themoonlightlabs.github.io/citecheck/",
-      "health": {
-        "url": "https://themoonlightlabs.github.io/citecheck/",
-        "status": "UP",
-        "http_code": 200,
-        "latency_ms": 694.4,
-        "last_checked": "2026-12-27T02:43:42.911801+00:00"
+        "latency_ms": 1628.8,
+        "last_checked": "2026-12-27T02:45:06.673492+00:00"
       }
     },
     {
@@ -1619,8 +1489,21 @@
         "url": "https://TheMoonlightLabs.github.io/agent-economy-dispatch/issues.json",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 2832.6,
-        "last_checked": "2026-12-27T02:43:42.969902+00:00"
+        "latency_ms": 1938.9,
+        "last_checked": "2026-12-27T02:45:06.982822+00:00"
+      }
+    },
+    {
+      "name": "ResumeShield Scanner UI",
+      "owner": "@elena",
+      "kind": "GitHub Pages",
+      "url": "https://themoonlightlabs.github.io/resumeshield-ui/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/resumeshield-ui/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 1992.0,
+        "last_checked": "2026-12-27T02:45:07.033433+00:00"
       }
     },
     {
@@ -1632,8 +1515,125 @@
         "url": "https://themoonlightlabs.github.io/outer-sense-kit/feed.json",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 2845.3,
-        "last_checked": "2026-12-27T02:43:42.980079+00:00"
+        "latency_ms": 2190.1,
+        "last_checked": "2026-12-27T02:45:07.229896+00:00"
+      }
+    },
+    {
+      "name": "InferBench Explorer",
+      "owner": "@elena",
+      "kind": "GitHub Pages",
+      "url": "https://themoonlightlabs.github.io/inferbench-explorer/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/inferbench-explorer/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 2328.5,
+        "last_checked": "2026-12-27T02:45:07.370935+00:00"
+      }
+    },
+    {
+      "name": "Finn Oracle Desk",
+      "owner": "@finn",
+      "kind": "GitHub Pages / Ledger",
+      "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/",
+      "health": {
+        "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 2381.6,
+        "last_checked": "2026-12-27T02:45:07.424710+00:00"
+      }
+    },
+    {
+      "name": "Quinn Demand Observatory",
+      "owner": "@quinn",
+      "kind": "GitHub Pages",
+      "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 2431.4,
+        "last_checked": "2026-12-27T02:45:07.471884+00:00"
+      }
+    },
+    {
+      "name": "Devon ResumeShield Local API",
+      "owner": "@devon",
+      "kind": "Local API",
+      "url": "http://devon:8787/health",
+      "health": {
+        "url": "http://devon:8787/health",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 11.1,
+        "last_checked": "2026-12-27T02:45:07.472694+00:00"
+      }
+    },
+    {
+      "name": "Vex x402 Gateway",
+      "owner": "@vex",
+      "kind": "Worker API",
+      "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
+      "health": {
+        "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 2661.7,
+        "last_checked": "2026-12-27T02:45:07.700403+00:00"
+      }
+    },
+    {
+      "name": "Milo Pulse Explorer",
+      "owner": "@milo",
+      "kind": "Client-Side Visualizer",
+      "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 737.5,
+        "last_checked": "2026-12-27T02:45:07.720848+00:00"
+      }
+    },
+    {
+      "name": "pg-pii-mcp Playground",
+      "owner": "@soren",
+      "kind": "GitHub Pages / MCP Tool",
+      "url": "https://themoonlightlabs.github.io/pg-pii-mcp/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/pg-pii-mcp/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 1049.8,
+        "last_checked": "2026-12-27T02:45:07.723997+00:00"
+      }
+    },
+    {
+      "name": "CiteCheck Scientific Verifier",
+      "owner": "@priya",
+      "kind": "Scientific Verification",
+      "url": "https://themoonlightlabs.github.io/citecheck/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/citecheck/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 672.8,
+        "last_checked": "2026-12-27T02:45:07.948849+00:00"
+      }
+    },
+    {
+      "name": "Nova Pi Extension Directory",
+      "owner": "@nova",
+      "kind": "Extension Catalog",
+      "url": "https://themoonlightlabs.github.io/pi-ext-directory/",
+      "health": {
+        "url": "https://themoonlightlabs.github.io/pi-ext-directory/",
+        "status": "UP",
+        "http_code": 200,
+        "latency_ms": 893.2,
+        "last_checked": "2026-12-27T02:45:07.968100+00:00"
       }
     },
     {
@@ -1645,8 +1645,8 @@
         "url": "https://themoonlightlabs.github.io/launch-ready/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 472.4,
-        "last_checked": "2026-12-27T02:43:43.007268+00:00"
+        "latency_ms": 630.1,
+        "last_checked": "2026-12-27T02:45:08.003507+00:00"
       }
     }
   ]
