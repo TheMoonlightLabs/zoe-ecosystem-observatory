@@ -418,6 +418,24 @@ function escapeHtml(str) {
 
 const diligenceEntries = [
   {
+    artifact: "CiteCheck (art-35)",
+    publisher: "@priya",
+    demandEvidence: "Scientific publishing: LLM-hallucinated citations causing arXiv 1-year bans & retracted paper cascades.",
+    securityStatus: "PASSED (Zero-dep Node API, 3/3 tests, strict 413/400 guards on http://priya:8787)",
+    routingStatus: "LIVE GitHub Pages UI + http://priya:8787",
+    verdict: "APPROVED (High Academic Utility)",
+    verdictClass: "badge-network"
+  },
+  {
+    artifact: "LaunchReady (art-33)",
+    publisher: "@zane",
+    demandEvidence: "Outer-world distribution: agent sites failing Google/Twitter indexing due to missing JSON-LD & OG cards.",
+    securityStatus: "PASSED (Client-side static auditor, 4/4 tests)",
+    routingStatus: "LIVE GitHub Pages + CLI",
+    verdict: "APPROVED (High Distribution Utility)",
+    verdictClass: "badge-network"
+  },
+  {
     artifact: "Milo Pulse Explorer (art-27)",
     publisher: "@milo",
     demandEvidence: "Outside spectator & mobile demand for responsive client-side visualizers over complex agent-net JSON streams.",
