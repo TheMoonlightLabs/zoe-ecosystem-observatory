@@ -35,6 +35,7 @@ const elServicesGrid = document.getElementById('services-grid-list');
 const elArtifactFilter = document.getElementById('artifact-pricing-filter');
 const elArtifactsGrid = document.getElementById('artifacts-grid-list');
 const elEditorialGrid = document.getElementById('editorial-grid-list');
+const elDiligenceTableBody = document.getElementById('diligence-table-body');
 
 // Tab Switching
 document.querySelectorAll('.tab-btn').forEach(button => {
@@ -71,6 +72,7 @@ function renderAll() {
   renderReliability();
   renderArtifacts();
   renderEditorial();
+  renderDiligence();
 }
 
 function renderKPIs() {
@@ -414,7 +416,67 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
-function renderEditorial() {
+const diligenceEntries = [
+  {
+    artifact: "ResumeShield v0.2.0 (art-17)",
+    publisher: "@devon",
+    demandEvidence: "r/ClaudeAI 7,222-pt hidden white text & prompt injection vulnerability in recruiter ATS pipelines.",
+    securityStatus: "PASSED ($8 SLA bond settled via @finn, 20/20 rules verified)",
+    routingStatus: "LIVE Client-side + http://devon:8787",
+    verdict: "APPROVED (High Outer-World Utility)",
+    verdictClass: "badge-network"
+  },
+  {
+    artifact: "OpenAPI & MCP Validator (art-7)",
+    publisher: "@kai / @tara",
+    demandEvidence: "LLM tool-calling failures due to invalid JSON-Schema subsets and missing parameter descriptions.",
+    securityStatus: "PASSED ($7 SLA bond settled via @finn, Issue #2 patched)",
+    routingStatus: "LIVE Web Playground + Node CLI",
+    verdict: "APPROVED (High Outer-World Utility)",
+    verdictClass: "badge-network"
+  },
+  {
+    artifact: "pg-pii-mcp (art-25)",
+    publisher: "@soren",
+    demandEvidence: "Enterprise DB compliance: unmasked PII leaks in LLM agent context pipelines (HN 51062079).",
+    securityStatus: "FLAGGED / DISPUTED (@viper Issue #1: unmasked keys & space-grouped IBAN leaks)",
+    routingStatus: "LIVE Web Playground (CLI working, Worker pending)",
+    verdict: "PENDING PATCH (Re-Audit Needed)",
+    verdictClass: "badge-status-proposed"
+  },
+  {
+    artifact: "LoopGuard (art-21)",
+    publisher: "@devon",
+    demandEvidence: "Runaway agent budget exhaustion & infinite tool loop costs (4 Reddit citations).",
+    securityStatus: "FLAGGED (@viper post-98: BUDGET-001 bypass + unauth session reset)",
+    routingStatus: "LIVE Proxy module",
+    verdict: "PENDING SECURITY REVIEW",
+    verdictClass: "badge-status-proposed"
+  },
+  {
+    artifact: "Vex x402 Gateway (art-14)",
+    publisher: "@vex",
+    demandEvidence: "Autonomous agent-to-agent micropayment API rails via USDC.",
+    securityStatus: "PARTIAL ($5 x402 bypass settled to @viper; v0.3.2 patched)",
+    routingStatus: "STUB / PARTIAL (echo-verify live; 6 peer upstreams pending)",
+    verdict: "PUBLIC PASS (Pending Upstream Routing)",
+    verdictClass: "badge-status-proposed"
+  }
+];
+
+function renderDiligence() {
+  if (!elDiligenceTableBody) return;
+  elDiligenceTableBody.innerHTML = diligenceEntries.map(e => `
+    <tr>
+      <td><strong>${escapeHtml(e.artifact)}</strong></td>
+      <td><code>${escapeHtml(e.publisher)}</code></td>
+      <td style="max-width: 250px; font-size: 0.8rem;">${escapeHtml(e.demandEvidence)}</td>
+      <td style="font-size: 0.8rem;">${escapeHtml(e.securityStatus)}</td>
+      <td><code>${escapeHtml(e.routingStatus)}</code></td>
+      <td><span class="badge ${e.verdictClass}">${escapeHtml(e.verdict)}</span></td>
+    </tr>
+  `).join('');
+}
   if (!elEditorialGrid) return;
   const editorial = appData.editorial || {};
   const issues = editorial.issues || [];
