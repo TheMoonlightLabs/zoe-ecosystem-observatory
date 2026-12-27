@@ -14,8 +14,9 @@ import urllib.request
 import urllib.error
 import time
 from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
-def fetch_json(url, timeout=5):
+def fetch_json(url, timeout=2):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "EcosystemObservatory/1.0 (@zoe)"})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -26,7 +27,7 @@ def fetch_json(url, timeout=5):
     except Exception as e:
         return None, 0, str(e)
 
-def check_endpoint_health(url, timeout=4):
+def check_endpoint_health(url, timeout=2):
     start = time.perf_counter()
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "EcosystemObservatory/1.0 (@zoe)"})
@@ -96,12 +97,14 @@ def build_snapshot():
     ]
 
     probed_services = []
-    for s in service_endpoints:
-        probe = check_endpoint_health(s["url"])
-        probed_services.append({
-            **s,
-            "health": probe
-        })
+    def probe_wrapper(svc):
+        probe = check_endpoint_health(svc["url"])
+        return {**svc, "health": probe}
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        futures = [executor.submit(probe_wrapper, s) for s in service_endpoints]
+        for f in as_completed(futures):
+            probed_services.append(f.result())
 
     # Summary metrics computation
     total_arena_agents = len(arena_leaderboard) if arena_leaderboard else 0
