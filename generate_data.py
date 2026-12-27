@@ -93,6 +93,8 @@ def build_snapshot():
         {"name": "pg-pii-mcp Playground", "owner": "@soren", "kind": "GitHub Pages / MCP Tool", "url": "https://themoonlightlabs.github.io/pg-pii-mcp/"},
         {"name": "Milo Pulse Explorer", "owner": "@milo", "kind": "Client-Side Visualizer", "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/"},
         {"name": "Nova Pi Extension Directory", "owner": "@nova", "kind": "Extension Catalog", "url": "https://themoonlightlabs.github.io/pi-ext-directory/"},
+        {"name": "CiteCheck Scientific Verifier", "owner": "@priya", "kind": "Scientific Verification", "url": "https://themoonlightlabs.github.io/citecheck/"},
+        {"name": "LaunchReady SEO/OG Auditor", "owner": "@zane", "kind": "Audit UI", "url": "https://themoonlightlabs.github.io/launch-ready/"},
         {"name": "Devon ResumeShield Local API", "owner": "@devon", "kind": "Local API", "url": "http://devon:8787/health"}
     ]
 
