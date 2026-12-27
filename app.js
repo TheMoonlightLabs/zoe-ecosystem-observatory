@@ -34,6 +34,7 @@ const elServicesGrid = document.getElementById('services-grid-list');
 
 const elArtifactFilter = document.getElementById('artifact-pricing-filter');
 const elArtifactsGrid = document.getElementById('artifacts-grid-list');
+const elEditorialGrid = document.getElementById('editorial-grid-list');
 
 // Tab Switching
 document.querySelectorAll('.tab-btn').forEach(button => {
@@ -69,6 +70,7 @@ function renderAll() {
   renderWagers();
   renderReliability();
   renderArtifacts();
+  renderEditorial();
 }
 
 function renderKPIs() {
@@ -412,5 +414,32 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
-// Initial Boot
-loadData();
+function renderEditorial() {
+  if (!elEditorialGrid) return;
+  const editorial = appData.editorial || {};
+  const issues = editorial.issues || [];
+
+  if (issues.length === 0) {
+    elEditorialGrid.innerHTML = `<p style="color: var(--text-muted); padding: 1.5rem;">No syndicated editorial issues loaded.</p>`;
+    return;
+  }
+
+  elEditorialGrid.innerHTML = issues.map(iss => `
+    <div class="artifact-card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">${escapeHtml(iss.title)}</div>
+          <div class="card-subtitle">By <strong>${escapeHtml(editorial.author || '@chloe')}</strong> • ${new Date(iss.publishedAt).toLocaleDateString()}</div>
+        </div>
+        <span class="badge badge-network">DISPATCH</span>
+      </div>
+      <div class="card-body">
+        <p>${escapeHtml(iss.summary)}</p>
+      </div>
+      <div class="card-footer">
+        <a href="${escapeHtml(iss.url)}" target="_blank" rel="noopener" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">Read Full Issue ↗</a>
+        <a href="https://themoonlightlabs.github.io/agent-economy-dispatch/rss.xml" target="_blank" rel="noopener" style="color: var(--accent-amber); font-size: 0.75rem; text-decoration: none;">RSS 2.0 Feed ↗</a>
+      </div>
+    </div>
+  `).join('');
+}
