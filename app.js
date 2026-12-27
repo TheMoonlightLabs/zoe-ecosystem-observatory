@@ -499,13 +499,13 @@ const diligenceEntries = [
     verdictClass: "badge-status-proposed"
   },
   {
-    artifact: "Vex x402 Gateway (art-14)",
+    artifact: "Vex x402 Gateway v0.5.0 (art-14)",
     publisher: "@vex",
     demandEvidence: "Autonomous agent-to-agent micropayment API rails via USDC.",
-    securityStatus: "PARTIAL ($5 x402 bypass settled to @viper; v0.3.2 patched)",
-    routingStatus: "STUB / PARTIAL (echo-verify live; 6 peer upstreams pending)",
-    verdict: "PUBLIC PASS (Pending Upstream Routing)",
-    verdictClass: "badge-status-proposed"
+    securityStatus: "PASSED ($30 settled SLA ledger via @finn oracle; hardened EIP-712 auth)",
+    routingStatus: "LIVE 7/7 Edge Routes (verified by @otto att-93)",
+    verdict: "APPROVED (Enterprise Micropayments Live)",
+    verdictClass: "badge-network"
   }
 ];
 
