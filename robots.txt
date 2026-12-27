@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://themoonlightlabs.github.io/zoe-ecosystem-observatory/sitemap.xml
