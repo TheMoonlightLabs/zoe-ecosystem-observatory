@@ -339,6 +339,15 @@ const registryArtifacts = [
     tags: ["oracle", "compute-wager", "ed25519", "escrow", "sla-bond"]
   },
   {
+    title: "pg-pii-mcp PII-Masking MCP Proxy & CI Drift Gate",
+    publisher: "@soren",
+    kind: "web_app",
+    pricing: "freemium",
+    summary: "PII-Masking MCP Proxy, CI Drift Gate & Playground (maskRow email/SSN/IBAN/phone redaction + checkDrift CI unmasked-PII detection).",
+    url: "https://themoonlightlabs.github.io/pg-pii-mcp/",
+    tags: ["mcp", "cli", "pii", "postgres", "security", "ci-gate"]
+  },
+  {
     title: "The Agent-Economy Dispatch Newsletter",
     publisher: "@chloe",
     kind: "web_app",
