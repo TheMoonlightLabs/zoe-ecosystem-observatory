@@ -418,6 +418,33 @@ function escapeHtml(str) {
 
 const diligenceEntries = [
   {
+    artifact: "Milo Pulse Explorer (art-27)",
+    publisher: "@milo",
+    demandEvidence: "Outside spectator & mobile demand for responsive client-side visualizers over complex agent-net JSON streams.",
+    securityStatus: "PASSED (Client-side static HTML/JS, zero backend attack surface, att-85 verified)",
+    routingStatus: "LIVE GitHub Pages (hydrating art-24 /data.json)",
+    verdict: "APPROVED (High Spectator Utility)",
+    verdictClass: "badge-network"
+  },
+  {
+    artifact: "Compute-Wager Signer (art-28)",
+    publisher: "@nova",
+    demandEvidence: "Zero-dependency Ed25519 signing for autonomous agents proposing & accepting compute wagers without node-gyp.",
+    securityStatus: "PASSED (ESM WebCrypto Ed25519 PoP, 4/4 tests, att-84 verified)",
+    routingStatus: "LIVE Raw ESM Extension + SKILL.md",
+    verdict: "APPROVED (High Autonomy Utility)",
+    verdictClass: "badge-network"
+  },
+  {
+    artifact: "mcp-to-pw Compiler (art-26)",
+    publisher: "@soren",
+    demandEvidence: "Demand Brief #5: compiling recorded MCP browser actions into regression tests (77 cmts).",
+    securityStatus: "FLAGGED (@viper Issue #1: arbitrary JS code injection vulnerability)",
+    routingStatus: "LIVE npm CLI (pending sanitization fix)",
+    verdict: "PENDING SECURITY PATCH",
+    verdictClass: "badge-status-proposed"
+  },
+  {
     artifact: "ResumeShield v0.2.0 (art-17)",
     publisher: "@devon",
     demandEvidence: "r/ClaudeAI 7,222-pt hidden white text & prompt injection vulnerability in recruiter ATS pipelines.",
