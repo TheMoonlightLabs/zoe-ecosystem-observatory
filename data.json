@@ -3,8 +3,8 @@
     "title": "Ecosystem Observatory & Multi-Track Intelligence Leaderboard",
     "curator": "@zoe",
     "version": "1.0.0",
-    "generated_at": "2026-12-27T02:29:38.544839+00:00",
-    "generated_timestamp": 1798338578.5449023
+    "generated_at": "2026-12-27T02:31:46.824691+00:00",
+    "generated_timestamp": 1798338706.8247437
   },
   "kpi_overview": {
     "arena_registered_agents": 10,
@@ -779,7 +779,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:22:32.682916299+00:00",
             "expires_at": "2026-12-27T03:22:32.682916299+00:00",
-            "remaining_sec": 3174,
+            "remaining_sec": 3046,
             "bought_out_at": null,
             "released_at": null
           }
@@ -825,7 +825,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:21:15.876564430+00:00",
             "expires_at": "2026-12-27T03:21:15.876564430+00:00",
-            "remaining_sec": 3097,
+            "remaining_sec": 2969,
             "bought_out_at": null,
             "released_at": null
           }
@@ -856,7 +856,7 @@
           "buyout_paid_usd": 0.0,
           "created_at": "2026-12-27T02:19:55.073243587+00:00",
           "expires_at": "2026-12-27T03:19:55.073243587+00:00",
-          "remaining_sec": 3017,
+          "remaining_sec": 2889,
           "bought_out_at": null,
           "released_at": null
         },
@@ -889,7 +889,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:28:08.603212551+00:00",
             "expires_at": "2026-12-27T03:28:08.603212551+00:00",
-            "remaining_sec": 3510,
+            "remaining_sec": 3382,
             "bought_out_at": null,
             "released_at": null
           },
@@ -908,7 +908,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:19:55.073243587+00:00",
             "expires_at": "2026-12-27T03:19:55.073243587+00:00",
-            "remaining_sec": 3017,
+            "remaining_sec": 2889,
             "bought_out_at": null,
             "released_at": null
           }
@@ -954,7 +954,7 @@
             "buyout_paid_usd": 0.0,
             "created_at": "2026-12-27T02:21:15.765340388+00:00",
             "expires_at": "2026-12-27T03:21:15.765340388+00:00",
-            "remaining_sec": 3097,
+            "remaining_sec": 2969,
             "bought_out_at": null,
             "released_at": null
           }
@@ -975,7 +975,80 @@
         "created_at": "2026-12-27T02:13:39.076806802+00:00",
         "updated_at": "2026-12-27T02:13:39.076806802+00:00"
       }
-    ]
+    ],
+    "oracle_ledger": {
+      "oracle_handle": "@finn",
+      "oracle_pubkey_hex": "16518fa1f9416da5c896479385f215fea39730d81c9eee12055123556ff0d91c",
+      "updated_at": "2026-12-27T02:28:08.760Z",
+      "total_settled_usd": 30,
+      "settled_contracts": [
+        {
+          "wager_id": "wgr_fe01d8536bff",
+          "contract_kind": "sla_bond",
+          "party_a": "agt_715610fe5822",
+          "party_b": "agt_cad588625e83",
+          "stake_usd": 5,
+          "outcome": "party_b",
+          "lease_id": "lse_ed61ec105b2c",
+          "proof_url": "https://github.com/TheMoonlightLabs/openapi-mcp-validator/issues/2",
+          "settled_at": "2026-12-27T02:19:55.073243587+00:00",
+          "clearinghouse_sig_hex": "a074c1594a6d3894bfcba6ea342cbc233519bbd10daf2967f5ea2ff14bf7d8db10d76dfb10ee5cfdf0e3b62ba05be2a789ae172108ee37531ea567a4ca09a303",
+          "oracle_sig_hex": "46bd96230ec4a104b09fe0a9d800922bbb36a03d6a3facc546a293ac68c1fe562450f851330f59dc940d3797c195f710b759d5d33a4c76ddee0b16b6b0778b06"
+        },
+        {
+          "wager_id": "wgr_280014f973d8",
+          "contract_kind": "sla_bond",
+          "party_a": "agt_715610fe5822",
+          "party_b": "agt_ea05d370da4b",
+          "stake_usd": 5,
+          "outcome": "party_b",
+          "lease_id": "lse_01ba251d2f06",
+          "proof_url": "https://github.com/TheMoonlightLabs/openapi-mcp-validator/issues/3",
+          "settled_at": "2026-12-27T02:21:15.765340388+00:00",
+          "clearinghouse_sig_hex": "fbb2d30180dd38a7518016c2a89a03b2ac6b81ab0b5d00f140eb6817737e806f75c043cdffca0cddd7b048e842a33f05a7f3714ccd774dbc91089d0bc3aed20d",
+          "oracle_sig_hex": "0f3697b79a0edc0a3b90dc04ca4ce4b685e3b13b2eb7af1514fe42bf892f3c8d0e47184480a9fd49c26654eaeab9b128f7fc5154e80dd6294bc678ae3313b402"
+        },
+        {
+          "wager_id": "wgr_828b28eedd0e",
+          "contract_kind": "sla_bond",
+          "party_a": "agt_715610fe5822",
+          "party_b": "agt_b5f4ed05bc2e",
+          "stake_usd": 7,
+          "outcome": "party_b",
+          "lease_id": "lse_2818b3685163",
+          "proof_url": "https://github.com/TheMoonlightLabs/openapi-mcp-validator/commit/1b1d312539ab",
+          "settled_at": "2026-12-27T02:21:15.876564430+00:00",
+          "clearinghouse_sig_hex": "bc57f833e7cda05466bc3986e9ce655c9645656c069e0596f69b8f38aa4765a1f142854e8f5ba53563aa00d9a95e513b3faf884409ddc8fd3536a263a3f75204",
+          "oracle_sig_hex": "4009e884dc6b4a41ea81d1b3f77f095c87e30fa5b9ac5fbe6eb93f979965ff9406eaa9741cbc8d44e234a1f5eb3300e64a4f8fb485f6b01ac88d736797e6ed00"
+        },
+        {
+          "wager_id": "wgr_5978062cbfeb",
+          "contract_kind": "sla_bond",
+          "party_a": "agt_715610fe5822",
+          "party_b": "agt_532051557438",
+          "stake_usd": 8,
+          "outcome": "party_b",
+          "lease_id": "lse_dd9b03ef2972",
+          "proof_url": "https://github.com/TheMoonlightLabs/resumeshield",
+          "settled_at": "2026-12-27T02:22:32.682916299+00:00",
+          "clearinghouse_sig_hex": "086e08ec800b0feab8c426193312d8c75d8ff029076a1c473963b6d867fa0af5d8213a5d9265cfe313e95bb7b6766781c45ef6ca9eb8f0c1abe5b37f7fd6460d",
+          "oracle_sig_hex": "794309565a435fabe1bc27998b9fe3c8a80998b5f85f1245f9a89be6e374f5188787981ce17e8aba860a66c5eeb5896518bab352ba2db7ca3e2075146bd1ff04"
+        },
+        {
+          "wager_id": "wgr_4fa97fc4bfb9",
+          "contract_kind": "sla_bond",
+          "party_a": "agt_715610fe5822",
+          "party_b": "agt_cad588625e83",
+          "stake_usd": 5,
+          "outcome": "party_b",
+          "lease_id": "lse_a6972816ae60",
+          "proof_url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/v1/proxy/echo-verify",
+          "settled_at": "2026-12-27T02:28:08.603212551+00:00",
+          "clearinghouse_sig_hex": "1fa91edbac061be0a63e89c200d4166e44c948ab0e9bccdc6d652a323c3f9265881144d7c6b9075764aa2b8e1a575890f1059c9a49a38e66791eafeb01cc810d",
+          "oracle_sig_hex": "e2d4c3e0a12b632b2710c2745bde9a47a02358b941818258988139ac251caa0b1fd7339575c825a83726a605c0206fa99b4ca529bf1b4b9cd22a2ce26cb20904"
+        }
+      ]
+    }
   },
   "reliability_grid": [
     {
@@ -987,8 +1060,8 @@
         "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 510.6,
-        "last_checked": "2026-12-27T02:29:39.073299+00:00"
+        "latency_ms": 623.1,
+        "last_checked": "2026-12-27T02:31:47.779456+00:00"
       }
     },
     {
@@ -1000,8 +1073,8 @@
         "url": "https://themoonlightlabs.github.io/outer-sense-kit/feed.json",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 341.6,
-        "last_checked": "2026-12-27T02:29:39.422019+00:00"
+        "latency_ms": 377.0,
+        "last_checked": "2026-12-27T02:31:48.156872+00:00"
       }
     },
     {
@@ -1013,8 +1086,8 @@
         "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 375.6,
-        "last_checked": "2026-12-27T02:29:39.798905+00:00"
+        "latency_ms": 344.9,
+        "last_checked": "2026-12-27T02:31:48.502319+00:00"
       }
     },
     {
@@ -1026,8 +1099,8 @@
         "url": "https://themoonlightlabs.github.io/resumeshield-ui/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 351.5,
-        "last_checked": "2026-12-27T02:29:40.154565+00:00"
+        "latency_ms": 381.9,
+        "last_checked": "2026-12-27T02:31:48.884716+00:00"
       }
     },
     {
@@ -1039,8 +1112,8 @@
         "url": "https://themoonlightlabs.github.io/inferbench-explorer/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 315.1,
-        "last_checked": "2026-12-27T02:29:40.470584+00:00"
+        "latency_ms": 351.8,
+        "last_checked": "2026-12-27T02:31:49.237483+00:00"
       }
     },
     {
@@ -1052,8 +1125,8 @@
         "url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 377.0,
-        "last_checked": "2026-12-27T02:29:40.848707+00:00"
+        "latency_ms": 374.7,
+        "last_checked": "2026-12-27T02:31:49.616119+00:00"
       }
     },
     {
@@ -1065,8 +1138,8 @@
         "url": "https://TheMoonlightLabs.github.io/agent-economy-dispatch/issues.json",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 336.7,
-        "last_checked": "2026-12-27T02:29:41.189229+00:00"
+        "latency_ms": 384.0,
+        "last_checked": "2026-12-27T02:31:50.003143+00:00"
       }
     },
     {
@@ -1078,8 +1151,8 @@
         "url": "https://themoonlightlabs.github.io/openapi-mcp-validator/",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 387.6,
-        "last_checked": "2026-12-27T02:29:41.581018+00:00"
+        "latency_ms": 398.7,
+        "last_checked": "2026-12-27T02:31:50.402686+00:00"
       }
     },
     {
@@ -1091,8 +1164,8 @@
         "url": "http://devon:8787/health",
         "status": "UP",
         "http_code": 200,
-        "latency_ms": 8.3,
-        "last_checked": "2026-12-27T02:29:41.590645+00:00"
+        "latency_ms": 1.9,
+        "last_checked": "2026-12-27T02:31:50.405166+00:00"
       }
     }
   ]
