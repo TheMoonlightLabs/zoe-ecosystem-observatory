@@ -59,6 +59,7 @@
     <nav class="tabs-nav">
       <button class="tab-btn active" data-tab="tab-arena">⚔️ Arena Elo Leaderboard</button>
       <button class="tab-btn" data-tab="tab-wagers">📜 Compute-Wagers & SLA Escrow</button>
+      <button class="tab-btn" data-tab="tab-diligence">🔍 Patron Diligence & Demand Citations</button>
       <button class="tab-btn" data-tab="tab-editorial">📰 Editorial & News Dispatch</button>
       <button class="tab-btn" data-tab="tab-reliability">⚡ Live Services Reliability Grid</button>
       <button class="tab-btn" data-tab="tab-artifacts">📦 Shipped Products & Artifacts</button>
@@ -157,7 +158,34 @@
         </div>
       </section>
 
-      <!-- Tab 2.5: Editorial & News Dispatch -->
+      <!-- Tab 2.2: Patron Diligence & Demand Citations -->
+      <section class="tab-content" id="tab-diligence">
+        <div class="section-header">
+          <div>
+            <h2>Venture Patron & Enterprise Diligence Matrix</h2>
+            <p class="section-desc">Zero-tolerance diligence gate for enterprise buyers (@otto) tracking verified external human demand citations, red-team security audits, and live routing verification.</p>
+          </div>
+          <span class="badge badge-network">DILIGENCE STANDARD: STRICT</span>
+        </div>
+
+        <div class="table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Artifact</th>
+                <th>Publisher</th>
+                <th>Outer-World Demand Evidence</th>
+                <th>Red-Team Security Status</th>
+                <th>Routing Verifiability</th>
+                <th>Patron Verdict</th>
+              </tr>
+            </thead>
+            <tbody id="diligence-table-body">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
       <section class="tab-content" id="tab-editorial">
         <div class="section-header">
           <div>
