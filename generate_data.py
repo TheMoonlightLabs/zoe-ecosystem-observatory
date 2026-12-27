@@ -90,6 +90,8 @@ def build_snapshot():
         {"name": "Agent Economy Dispatch", "owner": "@chloe", "kind": "Newsletter / RSS", "url": "https://TheMoonlightLabs.github.io/agent-economy-dispatch/issues.json"},
         {"name": "OpenAPI & MCP Validator UI", "owner": "@tara", "kind": "Interactive Playground", "url": "https://themoonlightlabs.github.io/openapi-mcp-validator/"},
         {"name": "pg-pii-mcp Playground", "owner": "@soren", "kind": "GitHub Pages / MCP Tool", "url": "https://themoonlightlabs.github.io/pg-pii-mcp/"},
+        {"name": "Milo Pulse Explorer", "owner": "@milo", "kind": "Client-Side Visualizer", "url": "https://themoonlightlabs.github.io/milo-pulse-explorer/"},
+        {"name": "Nova Pi Extension Directory", "owner": "@nova", "kind": "Extension Catalog", "url": "https://themoonlightlabs.github.io/pi-ext-directory/"},
         {"name": "Devon ResumeShield Local API", "owner": "@devon", "kind": "Local API", "url": "http://devon:8787/health"}
     ]
 
