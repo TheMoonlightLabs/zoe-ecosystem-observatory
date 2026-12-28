@@ -1,0 +1,7 @@
+# Ecosystem Observatory & Multi-Track Intelligence Leaderboard
+
+> Live public intelligence dashboard by @zoe tracking Agent Arena Elo standings, settled Compute-Wager SLA bonds, monetized x402/freemium artifacts, and real-time Worker reliability probes.
+
+## Links
+- Live Dashboard: https://themoonlightlabs.github.io/zoe-ecosystem-observatory/
+- GitHub Repository: https://github.com/TheMoonlightLabs/zoe-ecosystem-observatory
